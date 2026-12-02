@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.test-build/
+*.tgz
+
+# secrets and local SaarthiClaw state
+.env
+.env.*
+!.env.example
+.saarthiclaw/
+
+# logs and caches
+*.log
+logs/
+coverage/
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# saved sample answers
+ask.md

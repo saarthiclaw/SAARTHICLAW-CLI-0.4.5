@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaarthiClaw — AI-Powered Multi-Platform Developer Assistant</title>
+<meta name="description" content="SaarthiClaw is an AI-powered developer assistant that helps you understand codebases, plan features, and safely prepare code changes across CLI and Telegram — with a human always in the loop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header">`
+  <nav class="navbar" aria-label="Primary">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="34" height="34" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2563EB"/>
+              <stop offset="1" stop-color="#7C3AED"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#markGrad)"/>
+          <path d="M14 30 L20 16 M22 32 L27 15 M30 30 L36 16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none"/>
+        </svg>
+      </span>
+      <span class="brand-name">Saarthi<span class="brand-accent">Claw</span></span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#modes">AI Modes</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#future">Roadmap</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#github" class="btn btn-ghost">View GitHub</a>
+      <a href="../authorization/login.html" class="btn btn-primary">Login/signup</a>
+
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="claw-slash claw-slash--hero" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Shared AI Core &middot; CLI &middot; Telegram</p>
+        <h1>
+          Your codebase, <span class="text-gradient">explained, planned,</span>
+          and safely changed.
+        </h1>
+        <p class="hero-lead">
+          SaarthiClaw is an AI-powered developer assistant that helps you understand
+          unfamiliar codebases, turn goals into implementation plans, and prepare code
+          modifications — while you stay in complete control of every change.
+        </p>
+        <div class="hero-actions">
+          <a href="#get-started" class="btn btn-primary btn-lg">
+            Get Started
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#github" class="btn btn-outline btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.94 3.2 9.13 7.66 10.61.56.1.76-.25.76-.54 0-.27-.01-1.15-.02-2.09-3.12.68-3.78-1.33-3.78-1.33-.51-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.72 1.15 1.72 1.15 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.15-3.01-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.6 10.6 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3.01 0 4.31-2.63 5.26-5.13 5.54.4.35.76 1.04.76 2.1 0 1.52-.01 2.74-.01 3.11 0 .29.19.65.77.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></svg>
+            View GitHub
+          </a>
+        </div>
+
+        <dl class="hero-inline-stats">
+          <div><dt>AI Modes</dt><dd>3</dd></div>
+          <div><dt>Platforms</dt><dd>2</dd></div>
+          <div><dt>AI Core</dt><dd>1 shared</dd></div>
+          <div><dt>Approval</dt><dd>100% yours</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" role="img" aria-label="Illustration of the SaarthiClaw terminal assisting a developer">
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="terminal-title">saarthiclaw — agent mode</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="t-prompt">&gt;</span> saarthi ask "how does auth work here?"</p>
+            <p class="t-dim">Scanning 214 files across 3 services…</p>
+            <p class="t-out">Auth flows through <span class="t-hi">/services/auth</span> using signed JWTs, refreshed by a background worker.</p>
+            <p><span class="t-prompt">&gt;</span> saarthi plan "add refresh-token rotation"</p>
+            <p class="t-out">Generated a 5-step roadmap. Ready for review.</p>
+            <p><span class="t-prompt">&gt;</span> saarthi agent apply</p>
+            <p class="t-diff">+ rotateRefreshToken()<br>&nbsp;&nbsp;await store.revoke(oldToken)</p>
+            <p class="t-approve">Waiting for developer approval <span class="blinker">▍</span></p>
+          </div>
+        </div>
+        <div class="orbit-chip chip-1">Ask Mode</div>
+        <div class="orbit-chip chip-2">Plan Mode</div>
+        <div class="orbit-chip chip-3">Agent Mode</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">About SaarthiClaw</p>
+        <h2>One assistant, every entry point into your workflow.</h2>
+        <p class="section-lead">
+          SaarthiClaw is an AI-powered developer assistant built to remove the friction of
+          switching between documentation, chat tools, and your IDE. A single shared AI core
+          powers every interface, so the assistant you talk to in your terminal understands
+          the same project the same way it does inside Telegram.
+        </p>
+        <ul class="check-list">
+          <li><span class="check-icon" aria-hidden="true">✔</span> Understand codebases in minutes, not days</li>
+          <li><span class="check-icon" aria-hidden="true">✔</span> Plan new features with a clear implementation roadmap</li>
+          <li><span class="check-icon" aria-hidden="true">✔</span> Prepare safe code modifications before anything is applied</li>
+        </ul>
+        <p class="section-lead about-footnote">
+          Every interface — CLI or Telegram today, more tomorrow — talks to the same
+          Shared AI Core, so context and behavior stay consistent everywhere you work.
+        </p>
+      </div>
+
+      <div class="about-visual" aria-hidden="true">
+        <div class="core-orb">
+          <span class="core-orb-label">Shared<br>AI Core</span>
+        </div>
+        <div class="core-node node-cli">CLI</div>
+        <div class="core-node node-tg">Telegram</div>
+        <div class="core-node node-ask">Ask</div>
+        <div class="core-node node-plan">Plan</div>
+        <div class="core-node node-agent">Agent</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY SAARTHICLAW ============ -->
+  <section class="section why" id="why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Why SaarthiClaw?</p>
+        <h2>Built for how developers actually work.</h2>
+      </div>
+
+      <div class="card-grid card-grid-4">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Faster Codebase Understanding</h3>
+          <p>Ask questions in plain language and get answers grounded in your actual project structure, not generic documentation.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <h3>AI Feature Planning</h3>
+          <p>Turn a rough goal into a concrete, ordered implementation roadmap you can hand straight to your team.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Safe Code Generation</h3>
+          <p>Every generated change is shown as a reviewable diff — nothing is written to your codebase without your approval.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="6" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="14" width="8" height="6" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="14" width="8" height="6" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+          </span>
+          <h3>Multi-Platform Architecture</h3>
+          <p>One shared AI core powers the CLI and Telegram bot alike, ready to extend to new surfaces as you need them.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THREE AI MODES ============ -->
+  <section class="section modes" id="modes">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Three AI Modes</p>
+        <h2>Pick the mode that matches the moment.</h2>
+      </div>
+
+      <div class="card-grid card-grid-3">
+        <article class="mode-card mode-card--ask">
+          <span class="mode-badge">Mode 01</span>
+          <h3>Ask Mode</h3>
+          <p class="mode-desc">For understanding what you're working with.</p>
+          <ul class="mode-list">
+            <li>Explain project architecture</li>
+            <li>Answer project-specific questions</li>
+            <li>Understand unfamiliar code</li>
+          </ul>
+        </article>
+
+        <article class="mode-card mode-card--plan">
+          <span class="mode-badge">Mode 02</span>
+          <h3>Plan Mode</h3>
+          <p class="mode-desc">For turning intent into a clear path.</p>
+          <ul class="mode-list">
+            <li>Break goals into implementation steps</li>
+            <li>Generate a development roadmap</li>
+            <li>Reduce upfront planning effort</li>
+          </ul>
+        </article>
+
+        <article class="mode-card mode-card--agent">
+          <span class="mode-badge">Mode 03</span>
+          <h3>Agent Mode</h3>
+          <p class="mode-desc">For preparing changes, safely.</p>
+          <ul class="mode-list">
+            <li>Prepare code changes</li>
+            <li>Generate reviewable diffs</li>
+            <li>Wait for developer approval before applying</li>
+          </ul>
+          <span class="hitl-tag">Human-in-the-Loop by design</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ARCHITECTURE ============ -->
+  <section class="section architecture" id="architecture">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Architecture</p>
+        <h2>How a request moves through the system.</h2>
+      </div>
+
+      <div class="flow" role="img" aria-label="Architecture flow: Developer to CLI or Telegram, to Shared AI Core, to Ask, Plan, or Agent Mode, to OpenRouter API, to AI Response, to Developer Approval">
+        <div class="flow-node">Developer</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-node">CLI <span class="flow-sep">/</span> Telegram</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-node flow-node--accent">Shared AI Core</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-branch">
+          <div class="flow-node flow-node--small">Ask Mode</div>
+          <div class="flow-node flow-node--small">Plan Mode</div>
+          <div class="flow-node flow-node--small">Agent Mode</div>
+        </div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-node">OpenRouter API</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-node">AI Response</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+
+        <div class="flow-node flow-node--final">Developer Approval</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORKFLOW ============ -->
+  <section class="section workflow">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Workflow</p>
+        <h2>From question to change, in six steps.</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-marker">1</span>
+          <div class="timeline-content">
+            <h3>Developer asks a question</h3>
+            <p>Start from the CLI or Telegram with a question in plain language.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker">2</span>
+          <div class="timeline-content">
+            <h3>AI understands context</h3>
+            <p>The Shared AI Core reads the relevant parts of your project.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker">3</span>
+          <div class="timeline-content">
+            <h3>Select a mode</h3>
+            <p>Ask, Plan, or Agent — whichever matches the task at hand.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker">4</span>
+          <div class="timeline-content">
+            <h3>Generate a response</h3>
+            <p>An explanation, a roadmap, or a set of prepared code changes.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker">5</span>
+          <div class="timeline-content">
+            <h3>Developer reviews</h3>
+            <p>Every output is inspected before it goes any further.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-marker">6</span>
+          <div class="timeline-content">
+            <h3>Apply changes safely</h3>
+            <p>Only approved changes are ever applied to your codebase.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="section stack" id="stack">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Technology Stack</p>
+        <h2>Small, fast, dependable pieces.</h2>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-card"><span class="tech-mono">TS</span><span>TypeScript</span></div>
+        <div class="tech-card"><span class="tech-mono">Bun</span><span>Bun Runtime</span></div>
+        <div class="tech-card"><span class="tech-mono">OR</span><span>OpenRouter</span></div>
+        <div class="tech-card"><span class="tech-mono">TG</span><span>Telegram</span></div>
+        <div class="tech-card"><span class="tech-mono">$_</span><span>CLI</span></div>
+        <div class="tech-card"><span class="tech-mono">AI</span><span>AI Core</span></div>
+        <div class="tech-card"><span class="tech-mono">API</span><span>REST APIs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY COMPANIES ============ -->
+  <section class="section companies">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">For Engineering Teams</p>
+        <h2>Why companies should use SaarthiClaw</h2>
+      </div>
+
+      <div class="card-grid card-grid-3 benefit-grid">
+        <article class="benefit-card">
+          <h3>Increase Productivity</h3>
+          <p>Cut the time spent digging through code and docs before real work starts.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Reduce Learning Time</h3>
+          <p>Get new engineers oriented in an unfamiliar codebase in a fraction of the time.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Safer AI Assistance</h3>
+          <p>Human-in-the-loop by default — nothing changes without a developer's sign-off.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Reusable Architecture</h3>
+          <p>One shared AI core serves every interface, instead of rebuilding logic per platform.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Scalable Design</h3>
+          <p>Add new platforms and modes without re-architecting what already works.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Developer Control</h3>
+          <p>Every suggestion is reviewable, every change is approvable, every step is visible.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FUTURE SCOPE ============ -->
+  <section class="section future" id="future">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Future Scope</p>
+        <h2>What's next on the roadmap.</h2>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> WhatsApp Integration</div>
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> VS Code Extension</div>
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> Discord Bot</div>
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> GitHub Integration</div>
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> Team Collaboration</div>
+        <div class="roadmap-card"><span class="roadmap-check">✔</span> Cloud Dashboard</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT STATISTICS ============ -->
+  <section class="section stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">AI Modes</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Platforms</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Shared AI Core</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Developer Approval</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section cta" id="get-started">
+    <div class="claw-slash claw-slash--cta" aria-hidden="true"></div>
+    <div class="container cta-inner">
+      <h2>Start building faster with SaarthiClaw</h2>
+      <p>One assistant. Every entry point. Always your call before anything changes.</p>
+      <div class="cta-actions">
+        <a href="#download" class="btn btn-primary btn-lg">Download</a>
+        <a href="#github" class="btn btn-outline btn-lg" id="github">GitHub Repository</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="brand-name">Saarthi<span class="brand-accent">Claw</span></span>
+      <p>The AI-powered developer assistant that keeps you in control.</p>
+    </div>
+
+    <nav class="footer-col" aria-label="Quick links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#modes">AI Modes</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Technologies">
+      <h4>Technologies</h4>
+      <ul>
+        <li><a href="#stack">TypeScript</a></li>
+        <li><a href="#stack">Bun Runtime</a></li>
+        <li><a href="#stack">OpenRouter API</a></li>
+        <li><a href="#stack">Telegram Bot</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h4>Developer Assistant</h4>
+      <ul>
+        <li><a href="#get-started">Get Started</a></li>
+        <li><a href="#github">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; 2026 SaarthiClaw. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

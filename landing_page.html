@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaarthiClaw Landing Page</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 100%;
+            scroll-behavior: smooth;
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 85vh;
+            padding: 0 20px;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1471&q=80') no-repeat center center/cover;
+            color: white;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+        }
+
+        .btn-primary {
+            background-color: #ffc107;
+            color: #333;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: #e0a800;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+            color: #333;
+        }
+
+        section h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 30px;
+        }
+
+        .feature {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            flex: 1 1 280px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature h4 {
+            margin-bottom: 15px;
+            color: #0056b3;
+        }
+
+        .feature p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #555;
+        }
+
+        footer {
+            background: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .features {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SaarthiClaw</h1>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h2>Welcome to SaarthiClaw</h2>
+            <p>Your reliable partner for innovative solutions and seamless service.</p>
+            <a href="#features" class="btn-primary">Explore Features</a>
+        </div>
+    </div>
+
+    <section id="features">
+        <h3>Our Features</h3>
+        <div class="features">
+            <div class="feature">
+                <h4>Feature One</h4>
+                <p>Innovative technology that adapts to your needs and enhances productivity.</p>
+            </div>
+            <div class="feature">
+                <h4>Feature Two</h4>
+                <p>Seamless integration with your existing tools and systems for maximum efficiency.</p>
+            </div>
+            <div class="feature">
+                <h4>Feature Three</h4>
+                <p>Robust security protocols that ensure your data is safe and private.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h3>About SaarthiClaw</h3>
+        <p style="max-width: 700px; margin: 20px auto; font-size: 1.1rem; line-height: 1.6; color: #555;">
+            SaarthiClaw is dedicated to delivering exceptional solutions tailored to your business needs. Our team combines expertise and passion to bring you the best technology-driven results.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h3>Contact Us</h3>
+        <p style="max-width: 700px; margin: 20px auto; font-size: 1.1rem; line-height: 1.6; color: #555;">
+            Have questions or want to learn more? Reach out to us at <a href="mailto:info@saarthiclaw.com">info@saarthiclaw.com</a> or call us at <strong>+1 (555) 123-4567</strong>.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 SaarthiClaw. All rights reserved.</p>
+    </footer>
+</body>
+</html>

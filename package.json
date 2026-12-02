@@ -1,0 +1,75 @@
+{
+  "name": "saarthiclaw",
+  "version": "0.4.5",
+  "description": "An AI developer assistant that lives in your project's terminal. Ask, Plan and Agent modes — the AI proposes, you approve every change.",
+  "keywords": [
+    "ai",
+    "cli",
+    "agent",
+    "coding-assistant",
+    "developer-tools",
+    "openrouter",
+    "openai",
+    "anthropic",
+    "gemini",
+    "groq",
+    "ollama",
+    "code-review",
+    "approval",
+    "terminal",
+    "telegram",
+    "team",
+    "dashboard"
+  ],
+  "homepage": "https://github.com/hritik0447/SaarthiClaw#readme",
+  "bugs": {
+    "url": "https://github.com/hritik0447/SaarthiClaw/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hritik0447/SaarthiClaw.git"
+  },
+  "license": "MIT",
+  "author": "Hritik Vishnoi",
+  "type": "module",
+  "bin": {
+    "saarthiclaw": "dist/index.js",
+    "saarthiclaw-build": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "dev": "node scripts/build.mjs && node dist/index.js",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.5.1",
+    "@mendable/firecrawl-js": "^4.25.3",
+    "@openrouter/ai-sdk-provider": "^2.9.1",
+    "ai": "^6.0.201",
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "diff": "^9.0.0",
+    "figlet": "^1.11.0",
+    "marked": "^15.0.12",
+    "marked-terminal": "^7.3.0",
+    "telegraf": "^4.16.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/marked-terminal": "^6.1.1",
+    "@types/node": "^25.9.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}
